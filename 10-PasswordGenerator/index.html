@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PASSWORD GENERATOR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="interface">
+        <header class="header">
+            <h1>PASSWORD GENERATOR</h1>
+        </header>
+
+        <main class="main">
+            <div class="app">
+                <div class="password">
+                    <input type="text" id="result" readonly>
+                    <button id="copyBtn">COPY</button>
+                </div><!--password-->
+
+                <label class="passwordLenght">
+                    <span>Password Length:</span>
+                    <input type="range" min="8" max="32" oninput="this.nextElementSibling.value=this.value" class="range" id="passwordLength">
+                    <output>8</output>
+                </label>
+
+                <div class="options">
+                    <div class="upperCaseOption">
+                        <span>
+                            <div class="icon">A</div>
+                            <samp>Include Uppercase (A-Z)</samp>
+                        </span>
+
+                        <label class="toggle">
+                            <input type="checkbox" class="check" id="upperCaseOption">
+                            <span class="slider"></span>
+                        </label>
+                    </div><!--upperCaseOption-->
+
+                    <div class="lowerCaseOption">
+                        <span>
+                            <div class="icon">a</div>
+                            <samp>Include Lowercase (a-z)</samp>
+                        </span>
+
+                        <label class="toggle">
+                            <input type="checkbox" class="check" id="lowerCaseOption">
+                            <span class="slider"></span>
+                        </label>
+                    </div><!--lowerCaseOption-->
+
+                    <div class="numberOption">
+                        <span>
+                            <div class="icon">1</div>
+                            <samp>Include Numbers (0-9)</samp>
+                        </span>
+
+                        <label class="toggle">
+                            <input type="checkbox" class="check" id="numberOption">
+                            <span class="slider"></span>
+                        </label>
+                    </div><!--NumberOption-->
+
+                    <div class="specialOption">
+                        <span>
+                            <div class="icon">A</div>
+                            <samp>Include Symbols (@#$%)</samp>
+                        </span>
+
+                        <label class="toggle">
+                            <input type="checkbox" class="check" id="specialOption">
+                            <span class="slider"></span>
+                        </label>
+                    </div><!--specialOption-->
+                </div><!--options-->
+
+                <button id="generateBtn">Generate Password</button>
+            </div><!--app-->
+        </main>
+
+        <footer>
+            POWERED BY <span style="color: magenta;">GENESIO</span>
+        </footer>
+    </div><!--interface-->
+</body>
+<script src="script.js"></script>
+</html>

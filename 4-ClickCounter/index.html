@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CLICK COUNTER</title>
+    <link rel="stylesheet" href="./css/automatic.css">
+    <link rel="stylesheet" href="./css/manual.css">
+    <link rel="stylesheet" href="./css/geral.css">
+</head>
+<body>
+    
+    <div class="interface">
+        <header class="header">
+            <h1>CLICK COUNTER</h1>
+        </header><!--header-->
+
+        <main class="main">
+            <div class="manualCounter">
+                <h2>MANUAL COUNTER</h2>
+
+                <div class="displayManual" id="displayManual">
+                        <!-- <span id="content">22</span> -->
+                </div><!--display-->
+
+                <div class="btn" id="btnMan">
+                        <button id="addManual" class="add">+ +</button>
+                        <button id="subtractManual" class="subtract">- -</button>
+                </div><!--btn-->
+            </div><!--manualCounter-->
+
+            <div class="openIt">
+                <h3 style="font-style: italic;">Click on bellow button to open automatic counter</h3><br>
+                <button id="openAuto" class="openAuto">Open Automatic</button>
+            </div><!--openIt-->
+
+            <div class="automaticCounter" id="automaticCounter">
+                <div class="left">
+                    <h2>AUTOMATIC COUNTER</h2>
+
+                    <div class="displayAuto" id="displayAuto">
+                        <!-- <span id="content">22</span> -->
+                    </div><!--display-->
+    
+                    <div class="btnAuto" id="btnAuto">
+                        <button id="addAuto" class="addAuto">+ +</button>
+                        <button id="subtractAuto" class="subtractAuto">- -</button>
+                        <button id="stopAuto" class="stopAuto">Stop</button>
+                        <button id="resetAuto" class="resetAuto">Reset</button>
+                    </div><!--btn-->
+                </div><!--left-->
+                
+            <div class="right">
+                <div class="modalTime" id="modalTime">
+                        <div class="header">
+                            <input type="text" id="displayTime" class="displayTime" readonly value="1000">
+                            <span id="closeModal" class="closeModal">&#10006;</span>
+                        </div><!--header-->
+
+                        <div class="time" id="containerTime">
+                            <span id="time" style="cursor: grabbing;">5000</span>
+                            <span id="time">3000</span>
+                            <span id="time">5000</span>
+                            <span id="time">100</span>
+                            <span id="time">10</span>
+                        </div><!--time-->
+
+                        <button id="addTime" class="addTime">Add</button>
+                        
+                </div><!--modalTime-->
+
+                <button id="changeTime" class="changeTime">Change Time</button>
+            </div><!--right-->
+        </div><!--automaticCounter-->
+        </main><!--main-->
+
+        <footer>
+            Powered by <span style="color: magenta;">Genesio</span>
+        </footer>
+    </div><!--interface-->
+
+</body>
+<script src="./script/animation.js"></script>
+<script src="./script/action.js"></script>
+</html>

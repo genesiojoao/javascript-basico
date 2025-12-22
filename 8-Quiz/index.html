@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QUIZ - INFORMATICA</title>
+    <link rel="stylesheet" href="./css/geral.css">
+    <link rel="stylesheet" href="./css/beforeStart.css">
+    <link rel="stylesheet" href="./css/afterStart.css">
+    <link rel="stylesheet" href="./css/win.css">
+    <link rel="stylesheet" href="./css/lost.css">
+    <link rel="stylesheet" href="./css/modalExit.css">
+</head>
+<body>
+    
+    <div class="interface">
+        <div class="app">
+            <div class="beforeStart" id="beforeStart">
+                <div class="icons">
+                    <img src="img/file_00000000990c722f92fe0c09f377c3d7.png">
+                </div><!--icons-->
+    
+                <div class="title">
+                    <span>QUIZ DE</span>
+                    <h1>INFORMATICA BASICA</h1>
+                </div><!--title-->
+    
+                <div class="putKnow">
+                    <span>Ponha seus conhecimentos a prova!</span>
+                </div><!--putKnow-->
+    
+                <div class="btn">
+                    <button class="startBtn" id="startBtn">Iniciar</button>
+                </div><!--btn-->
+            </div><!--beforeStart-->
+
+            <fieldset class="afterStart" id="afterStart">
+                <legend class="placar">
+                    <div class="fase">
+                        Pergunta <span id="fase">1</span>/20
+                    </div><!--fase-->
+
+                    <div class="score">
+                        <span>Contagem: <samp id="score">0</samp></span>
+                    </div><!--score-->
+
+                    <div class="remainTime">
+                        <span>Tempo: <samp id="time">200</samp></span>
+                    </div><!--remainTime-->
+                </legend><!--placar-->
+
+                <div class="ownGame" id="ownGame">
+                     <h2 id="question" class="question">O que e computador?</h2>
+                     <div class="answers" id="answers">
+                        <button>a) primeira respopsta <samp>&#x2705;</samp></button>
+                        <button>b) primeira respopsta <samp>&#x274c;</samp></button>
+                        <button>c) primeira respopsta</button>
+                        <button>d) primeira respopsta</button>
+                     </div><!--answers-->
+
+                     <div class="btn">
+                        <button id="nextQuestion" class="nextQuestion">Proxima pergunta</button>
+                     </div><!--btn-->
+                </div><!--ownGAme-->
+            </fieldset><!--afterStart-->
+
+            <div class="win" id="win">
+                <h1>PARABENS!</h1>
+                <div class="box">
+                    <span id="winInfo">Voce completou o quiz!</span>
+                    <img src="./img/pngtree-gold-cup-winner-on-white-background-png-image_14745219.png">
+                    
+                    <div class="interact">
+                        <p id="harvestWin">Voce acertou todas as 20 perguntas!</p>
+
+                        <div class="btn" id="btn">
+                            <button class="playAgain" id="playAgain">JOGAR DE NOVO</button>
+                            <button class="stopPlay" id="stopPlay">ENCERRAR</button>
+                        </div><!--btn-->
+                    </div><!--interact-->
+                </div><!--box-->
+            </div><!--win-->
+
+            <div class="lost" id="lost">
+                <h1>FIM DE JOGO!</h1>
+                <div class="box">
+                    <span id="lostInfo">Tempo esgotado!</span>
+                    <img src="./img/pngtree-sad-emotion-emoji-png-image_14213910.png">
+                    
+                    <div class="interact">
+                        <p id="harvestLost">Voce acertou 11 das 20 perguntas!</p>
+
+                        <div class="btn" id="btnLost">
+                            <button class="playAgain" id="playAgain">TENTAR NOVAMENTE</button>
+                            <button class="stopPlay" id="stopPlay">ENCERRAR</button>
+                        </div><!--btn-->
+
+                        
+                    </div><!--interact-->
+                </div><!--box-->
+            </div><!--lost-->
+
+            <div class="modalExit" id="modalExit">
+                <div class="interface">
+                    <h2>Voce deseja realmente encerrar o jog?</h2>
+                    <div class="btn" id="btn">
+                        <button id="accept">SIM</button>
+                        <button id="deny">NAO</button>
+                    </div><!--btn-->
+                </div><!--interface-->
+            </div><!--modalExit-->
+        </div><!--app-->
+        
+    </div><!--interface-->
+    
+    <footer>
+        Powered By Genesio
+    </footer>
+
+
+</body>
+<script src="script.js"></script>
+<script src="/DATABASE/QUIZ/script.js"></script>
+</html>

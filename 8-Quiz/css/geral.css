@@ -1,0 +1,28 @@
+* {
+    margin: 0;
+    padding: 0;
+    user-select: none;
+    box-sizing: border-box;
+    color: #fff;
+}
+
+body {
+    background-image: url(/8-Quiz/img/file_00000000b4a8720ab47de1a173877864.png);
+    background-size: cover;
+}
+
+
+body>.interface .app {
+    padding-top: 10vh;
+    width: 50%;
+    margin: 15vh auto;
+    height: 70vh;
+    width: 70vw;
+}
+
+footer {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 28px;
+    text-align: center;
+    margin-top: -5vh;
+}

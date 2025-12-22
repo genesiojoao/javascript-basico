@@ -1,0 +1,102 @@
+.layout {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    height:610px;
+    width: 100%;
+    align-items: center;
+}
+
+.layout h2 {
+    font-size: 32px;
+}
+
+.layout > .interface {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.layout > .interface .section {
+    background-color: white;
+    height: 420px;
+    width: 80%;
+    /* overflow: hidden; */
+}
+
+.layout > .interface .section .header {
+    background-color: red;
+    height: 42px;
+    text-align: center;
+    padding: 10px;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.layout > .interface .section .rs {
+    background-color: dodgerblue;
+    height: calc(420px - 84px);
+    width: 90.52px;
+    margin-left: 72.8vw;
+    margin-top: -25.2%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.layout > .interface .section .footer {
+    background-color: magenta;
+    height: 42px;
+    text-align: center;
+    padding: 10px;
+    font-size: 20px;
+    font-weight: 600;
+    position: absolute;
+    width: 1333px;
+    cursor: pointer;
+}
+
+.layout > .interface .section .ls {
+    background-color: yellow;
+    height: 336px;
+    width: 90.52px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    font-weight: 600;
+    /* margin-top: -28.8%; */
+    
+}
+
+.layout > .interface .section .main {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    font-weight: 600;
+    background-color: brown;
+    width: calc(1333px - (90.52px + 90.52px));
+    height: 336px;
+    margin-left: 5.3vw;
+    margin-top: -19.7%;
+    position: absolute;
+}
+
+.layout > .interface .action {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin: 20px;
+}

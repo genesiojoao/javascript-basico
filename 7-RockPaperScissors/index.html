@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROCK-PAPER-SCISSORS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="interface">
+        <header class="header">
+            <svg width="500" height="200">
+                <defs>
+                    <path id="curve" d="M 50 150 Q 250 20 450 150"/>
+                </defs>
+
+                <text font-size="40" fill="white" font-weight="bold">
+                    <textPath href="#curve">
+                        ROCK-PAPER-SCISSORS
+                    </textPath>
+                </text>
+            </svg>          
+        </header>
+
+        <div class="responsive" id="responsive">
+            <!-- <span>CONGRATULATIONS, YOU'RE THE <br> WINNER!</span>
+            <p>THE GAME WILL RESTART AUTOMATICALLY WITHIN 10 SECONDS</p>
+            <span id="index">10</span>
+            <button class="restart" id="restart">RESTART NOW</button> -->
+        </div><!---->
+
+        <main class="main">
+            <div class="interface">
+                <div class="playerCard">
+                    <div class="player">
+                        <h2>PLAYER</h2>
+                    </div><!--player-->
+                    
+                    <div class="scoreBoard">
+                        <span class="scoreText">SCORE</span>
+                        <div class="score">
+                            <span class="scoreNumb" id="scoreNumbPlayer">0</span>
+                        </div><!--score-->
+                    </div><!--scoreBoard-->
+
+                    <div class="chosenGun" id="chosenGun">
+                        <!-- <img src="./img/tesoura.png">
+                        <span class="gunName">Scissors</span> -->
+                    </div><!--chosenGun-->
+
+                    <div class="guns">
+                        <button class="rock" id="rock">
+                            <img src="./img/pedra.png">
+                        </button><!--rock-->
+
+                        <button class="paper" id="paper">
+                            <img src="./img/papel.png" >
+                        </button><!--paper-->
+
+                        <button class="scissors" id="scissors">
+                            <img src="./img/tesoura.png" >
+                        </button><!--scissors-->
+                    </div><!--guns-->
+                </div><!--playerCard-->
+
+                <div class="classification">
+                    <h1>VS</h1>
+
+                    <div class="playerClass" id="playerClass">
+                        <img src="./img/5629243.png" id="icon" class="icon"><span> YOW WON</span>
+                    </div><!--playerClass-->
+
+                    <button class="playAgain" id="playAgain">START GAME</button><!--playAgain-->
+                </div><!--clssification-->
+
+                <div class="coputerCard">
+                    <div class="player">
+                        <h2>COMPUTER</h2>
+                    </div><!--player-->
+                    
+                    <div class="scoreBoard">
+                        <span class="scoreText">SCORE</span>
+                        <div class="score">
+                            <span class="scoreNumb" id="scoreNumbComputer">0</span>
+                        </div><!--score-->
+                    </div><!--scoreBoard-->
+
+                    <div class="chosenGun" id="chosenGunComputer">
+                        <!-- <img src="./img/papel.png">
+                        <span class="gunName">Scissors</span> -->
+                    </div><!--chosenGun-->
+
+                    <div class="guns">
+                        <span>- - - - - -</span>
+                    </div><!--guns-->
+                </div><!--playerCard-->
+            </div>
+        </main>
+
+        <footer class="footer">
+            POWERED BY <span>GENESIO</span>
+        </footer>
+    </div><!--interface-->
+</body>
+<script src="script.js"></script>
+</html>

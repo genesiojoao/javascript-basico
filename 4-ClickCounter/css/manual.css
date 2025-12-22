@@ -1,0 +1,53 @@
+
+body > .interface > .main .manualCounter {
+    /* background-color: red; */
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+    justify-content: space-between;
+}
+
+.main .manualCounter .displayManual {
+    background-color: #000;
+    width: 30%;
+    margin: 0 auto;
+    height: 20vh;
+    border: 1px solid gray;
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main .manualCounter .displayManual span {
+    color: #fff;
+    font-size: 150px;
+    text-shadow: 5px 5px 10px #fff;
+}
+
+.main .manualCounter .btn {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+    gap: 20px;
+}
+
+.main .manualCounter .btn .add {
+    background-color: green;
+    color: #fff;
+}
+
+.main .manualCounter .btn .add:hover {
+    background-color: #0d5f0d;
+}
+
+.main .manualCounter .btn .subtract {
+    background-color: gray;
+    color: #fff;
+}
+
+.main .manualCounter .btn .subtract:hover {
+    background-color: rgb(83, 79, 79);
+}

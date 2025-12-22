@@ -1,0 +1,117 @@
+@keyframes colorChange {
+    0%{background-image: linear-gradient(130deg, orangered, orange);}
+    50%{background-image: linear-gradient(-130deg, orangered, orange);}
+    100%{background-image: linear-gradient(130deg, orangered, orange);}
+}
+
+@keyframes out {
+    0% {
+        transform: scale(1.0);
+        transform: rotate(0deg);
+    }
+    50% {
+        transform: scale(1.2);
+        transform: rotate(-360deg);
+        opacity: 50%;
+    }
+    100% {
+        transform: scale(1.0);
+        transform: rotate(-360deg);
+        opacity: 0%;
+    }
+}
+
+.beforeStart {
+    width: 50vw;
+    height: 50vh;
+    background-image: url(/8-Quiz/img/file_00000000b4a8720ab47de1a173877864.png);
+    background-size: cover;
+    margin: 0 auto;
+    border-radius: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 10px 30px mediumslateblue,
+                0 -10px 20px #ffa600c4;
+    justify-content: space-between;
+    /* display: none; */
+}
+
+.beforeStart.out {
+    animation: out 3s;
+}
+
+.beforeStart .title {
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.beforeStart .title span {
+    color: orange;
+    font-size: 50px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    text-shadow: 0 5px 10px #ffac11;
+}
+
+.beforeStart .title h1 {
+    color: cyan;
+    letter-spacing: 5px;
+    font-size: 50px;
+    font-weight: bold;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-shadow: 0 0px 10px cyan;
+}
+
+.beforeStart .putKnow {
+    background-color: #0000ff62;
+    width: 60%;
+    padding: 15px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 10px rgba(0, 255, 255, 0.527);
+}
+
+.beforeStart .putKnow span {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 30px;
+    text-shadow: 2px 2px 2px #000;
+}
+
+.beforeStart .btn .startBtn {
+    background-image: linear-gradient(130deg, orangered, orange);
+    width: 200px;
+    padding: 10px 60px;
+    color: #fff;
+    font-size: 22px;
+    font-weight: bold;
+    border: 1px solid grey;
+    border-radius: 20px;
+    cursor: pointer;
+    transform: .3s;
+    animation: colorChange 1s infinite;
+    outline: none;
+}
+
+
+.beforeStart .btn .startBtn:hover {
+    animation: colorChange .3s infinite;
+    box-shadow: 0 0 20px orange;
+    outline: none;
+}
+
+.beforeStart .btn .startBtn:active {
+    animation: 0;
+    background: 0;
+    background-color: orange;
+}
+
+
+
+.icons img {
+    width: 200px;
+    border-radius: 100%;
+    box-shadow: 0 10px 10px #ffa60086,
+                0 -10px 10px #ffa60088
+}
+

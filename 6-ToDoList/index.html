@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO DO LIST</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="interface">
+        <header class="header">
+            <h1>TO DO LIST</h1>
+        </header><!--header-->
+
+        <main class="main" id="main">
+            <!-- <button id="addTask" class="addTask">Add New Task</button> -->
+
+            <div class="modal" id="modal">
+                <form id="form" class="form">
+                    <div class="modalHeader">
+                        <h2>ADD NEW TASK</h2>
+                        <span id="closeModal">&#10006;</span>
+                    </div><!--modalHeader-->
+
+                    <div class="modalMain">
+                        <input type="text" id="task" class="task" placeholder="insert your task" data-index = 'new'>
+                        <input type="datetime" placeholder="insert the time" id="dateTime" data-index = 'new'>
+                        <div class="btn">
+                            <button type="submit" id="submut" class="submit">Submit</button>
+                            <button type="reset" class="reset" id="reset">Reset</button>
+                        </div><!--btn-->
+                    </div><!--modalMain-->
+                </form>
+            </div><!--modal-->
+
+            <div class="toDoList" id="toDoList">
+                <header class="header">
+                    <h2>TO DO LIST</h2>
+                    <button id="addAnotherTask" class="addAnotherTask">Add Task</button>
+                </header>
+
+                <main class="main">
+                        <table id="taskList">
+                            <tr>
+                                <th>TASK</th>
+                                <th>EXECUTION TIME</th>
+                                <th>ACTION</th>
+                            </tr>
+                        </table>
+                </main>
+            </div><!--toDoList-->
+
+        </main><!--main-->
+
+        <footer class="footer">
+            Powered By <span style="color: blue;">Genesio</span>
+        </footer><!--footer-->
+    </div><!--interface-->
+</body>
+<script src="script.js"></script>
+</html>

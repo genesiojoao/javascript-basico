@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    user-select: none;
+    font-family: Arial, Helvetica, sans-serif;
+    color: darkblue;
+}
+
+body {
+    background-color: yellowgreen;
+    height: 100vh;
+    width: 100vw;
+}
+
+body > .interface {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    justify-content: space-between;
+}
+
+button {
+    cursor: pointer;
+    transition: .2s;
+    padding: 10px 40px;
+    border: 0;
+    font-size: 20px;
+    border-radius: 10px;
+    font-weight: 550;
+}
+
+button:active {
+    transform: scale(1.2);
+}
+
+body > .interface > .header {
+    width: 100%;
+    text-align: center;
+    height: 5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+body > .interface > .header h1 {
+    font-size: 40px;
+    text-shadow: 5px 10px 10px #000;
+}
+
+
+body > .interface > .main {
+    width: 100%;
+    text-align: center;
+    height: 80vh;
+}
+
+.openIt .openAuto {
+    background-color: gold;
+    color: #000;
+    transition: .2s;
+}
+
+.openIt .openAuto:hover {
+    background-color: rgb(167, 145, 21);
+}
+
+.openIt .openAuto:active {
+    background-color: gold;
+}
+
+body > .interface > footer {
+    /* background-color: #000; */
+    width: 100%;
+    text-align: center;
+    height: 5%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 5px;
+}

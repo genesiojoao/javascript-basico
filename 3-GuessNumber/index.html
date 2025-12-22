@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess The Number</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="interface">
+        <header class="header">
+            <h1>Number Guessing Game</h1>
+            <p>Try and guess a random number between 1-100</p>
+            <p>You have 10 attempts to guess the right number</p>
+        </header><!--header-->
+
+        <main class="main">
+            <div class="interface">
+                <div class="form" id="form">
+                    <input type="text" id="display" class="display" placeholder="insert number between (1-100)">
+                    <button id="submit" class="submit">Subit Guess</button>
+                </div><!--form-->
+                
+                
+                <div class="inform" id="inform">
+                    <ul>
+                        <li style="color: #fff;" id="previous">Previous guesses: </li>
+                        <li style="color: #fff;">Attempts remainig: <span id="attempts">0</span></li>
+                    </ul>
+
+                    <span style="color: #fff;"> Coment : <span id="coment" class="coment">No coment yet</span></span>
+
+                    <div class="winLost" id="winLost">
+
+                        <!-- <span>Game Over! Numer was ${}}</span>
+                        <button class="newGame" id="newGame">New Game</button> -->
+                    </div><!--winLost-->
+                </div><!--inform-->
+
+            </div><!--interface-->
+        </main><!--main-->
+
+        <footer class="footer">
+            Powered by <span style="color: chartreuse;">Genesio</span>
+        </footer>
+    </div><!--interface-->
+</body>
+<script src="script.js"></script>
+</html>

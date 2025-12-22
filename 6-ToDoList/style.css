@@ -1,0 +1,343 @@
+* {
+    margin: 0;
+    padding: 0;
+    user-select: none;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #fff;
+}
+
+body {
+    background-image: linear-gradient(to right, red, yellow);
+}
+
+.interface {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.interface>.header {
+    background-color: rgba(102, 51, 153, 0.274);
+    height: 15%;
+    display: flex;
+    align-items: center;justify-content: center;
+    width: 100%;
+    border: 1px solid #663399b9;
+    box-shadow: 5px 5px 5px #000;
+}
+
+.interface>.header h1 {
+    font-size: 50px;
+    text-shadow: 5px 5px 5px #000;
+}
+
+.interface>.main .addTask {
+    background-color: #663399a8;
+    padding: 20px 40px;
+    font-weight: 600;
+    font-size: 22px;
+    border: 1px solid #00000091;
+    box-shadow: 5px 5px 5px #000;
+    cursor: pointer;
+    border-radius: 10px;
+    text-shadow: 2px 2px 5px #000;
+    transition: .3s;
+    animation: pulse infinite 2s;
+    color: #fff;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1.0);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+    100% {
+        transform: scale(1.0);
+    }
+}
+
+
+
+.interface>.main .addTask.active {
+    animation: rotate 1s alternate;
+}
+
+@keyframes rotate {
+    0% {
+        transform: rotate(0deg);
+        opacity: 100%;
+    }
+    100% {
+        transform: rotate(360deg);
+        opacity: 0%;
+    }
+}
+
+
+.interface>.main .addTask:hover {
+    background-color: #66339971;
+    border: 1px solid rebeccapurple;
+}
+
+.interface>.main .addTask:active {
+    background-color: transparent;
+    border: 0;
+}
+
+.main .modal {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: #00000057;
+    display: flex;
+    align-items: center;justify-content: center;
+    opacity: 0%;
+    z-index: -1;
+    transition: 1s;
+}
+
+.main .modal.activeModal {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: #00000057;
+    display: flex;
+    align-items: center;justify-content: center;
+    opacity: 100%;
+    transition: 1s;
+    z-index: 1;
+}
+
+.modal .form{
+    background-color: #fff;
+    height: 35%;
+    width: 40%;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 10px 10px 10px #000;
+} 
+
+.modal .form .modalHeader {
+    background-image: linear-gradient(to right, #fff, #808080);
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    height: 20%;
+    display: flex;
+    padding-left: 35%;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.modal .form h2, span, button {
+    color: #000;
+}
+
+.modal .form h2 {
+    font-size: 30px;
+}
+
+.modal .form span {
+    font-size: 30px;
+    border-top-right-radius: 20px;
+    cursor: pointer;
+    transition: .3s;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 20px;
+}
+
+.modal .form span:hover {
+    background-color: rgba(255, 0, 0, 0.548);
+}
+
+.modal .form .modalMain {
+    background-image: linear-gradient(to right, #000, #fff);
+    height: calc(100% - 20%);
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.modal .form .modalMain input{
+    padding: 10px;
+    outline: none;
+    background-color: transparent;
+    border: 0;
+    border-bottom: 1px solid #808080;
+    font-size: 30px;
+    color: orange;
+    letter-spacing: 2px;
+}
+
+input::placeholder {
+    color: #808080;
+}
+
+.modal .form .modalMain .btn {
+    display: flex;
+    align-items: center;justify-content: center;
+    gap: 20px;
+}
+
+.modal .form .modalMain .btn .submit {
+    background-image: linear-gradient(to right, #008000d2, #ffff00d3);
+}
+
+.modal .form .modalMain .btn .submit:hover {
+    background-image: linear-gradient(to right, #116b11, #8f8f07);
+}
+
+.modal .form .modalMain .btn .reset {
+    background-image: linear-gradient(to right, #ff0000c0, rgba(255, 166, 0, 0.801));
+}
+
+.modal .form .modalMain .btn .reset:hover {
+    background-image: linear-gradient(to right, #b90909, rgb(189, 127, 12));
+}
+
+.modal .form .modalMain button {
+    padding: 10px 40px;
+    border-radius: 10px;
+    border: 1px solid;
+    cursor: pointer;
+    transition: .3s;
+    font-size: 16px;
+    font-weight: 560;
+}
+
+.toDoList {
+    background-color: #1e8fff9a;
+    width: 70vw;
+    height: 70vh;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 5px 5px 10px #000;
+}
+
+
+.toDoList>.header {
+    background-color: rgba(255, 255, 0, 0.452);
+    width: 100%;
+    display: flex;
+    padding: 0 20px 0 40%;
+    height: 10%;
+    align-items: center;
+    justify-content: space-between;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}   
+
+.toDoList>.header h2 {
+    font-size: 32px;
+    color: #000;
+}
+
+.toDoList>.header button {
+    padding: 10px 40px;
+    border: 1px solid orangered;
+    border-radius: 10px;
+    font-size: 18px;
+    background-color: orange;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.toDoList>.header button:hover {
+    background-color: rgb(211, 138, 4);
+}
+
+.toDoList>.main {
+    height: calc(100% - 10%);
+    padding: 40px;
+}
+
+.toDoList>.main table {
+    margin: 0 auto;
+    width: 100%;
+}
+
+.toDoList>.main table #mytr:hover {
+    background-color: #00000057;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.toDoList>.main table #mytr.active {
+    text-decoration: line-through;
+    background-color: gray;
+    z-index: 1;
+    user-select: none;
+    font-style: italic;
+    opacity: 30%;
+}
+
+.toDoList>.main table tr th{
+    font-size: 32px;
+}
+
+.toDoList>.main table tr td{
+    font-size: 28px;
+}
+
+.toDoList>.main table tr td button{
+    padding: 5px 15px;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: .3s;
+    width: 100px;
+    color: #fff;
+}
+
+.toDoList>.main table tr td .edit{
+    background-color: green;
+}
+.toDoList>.main table tr td .edit:hover{
+    background-color: rgb(14, 107, 14);
+}
+
+.toDoList>.main table tr td .delete{
+    background-color: red;
+}
+.toDoList>.main table tr td .delete:hover{
+    background-color: rgb(161, 9, 9);
+}
+
+.toDoList>.main table tr td .done {
+    background-color: orange;
+}
+.toDoList>.main table tr td .done:hover {
+    background-color: rgb(184, 126, 19);
+}
+
+.interface .footer {
+    display: flex;
+    gap: 10px;
+    font-size: 22px;
+    font-weight: 600;
+    background-color: rgba(102, 51, 153, 0.315);
+    width: 100%;
+    height: 7%;
+    justify-content: center;align-items: center;
+    border: 1px solid #663399b9;
+    box-shadow: 5px -5px 5px #000;
+    text-shadow: 2px 1px 2px #000;
+}
