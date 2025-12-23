@@ -30,7 +30,7 @@ body {
 }
 
 .interface>.header h1 {
-    font-size: 50px;
+    font-size: 40px;
     text-shadow: 5px 5px 5px #000;
 }
 
@@ -143,11 +143,11 @@ body {
 }
 
 .modal .form h2 {
-    font-size: 30px;
+    font-size: 25px;
 }
 
 .modal .form span {
-    font-size: 30px;
+    font-size: 25px;
     border-top-right-radius: 20px;
     cursor: pointer;
     transition: .3s;
@@ -179,7 +179,7 @@ body {
     background-color: transparent;
     border: 0;
     border-bottom: 1px solid #808080;
-    font-size: 30px;
+    font-size: 25px;
     color: orange;
     letter-spacing: 2px;
 }
@@ -290,11 +290,11 @@ input::placeholder {
 }
 
 .toDoList>.main table tr th{
-    font-size: 32px;
+    font-size: 25px;
 }
 
 .toDoList>.main table tr td{
-    font-size: 28px;
+    font-size: 25px;
 }
 
 .toDoList>.main table tr td button{

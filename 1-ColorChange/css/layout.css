@@ -41,8 +41,8 @@
     background-color: dodgerblue;
     height: calc(420px - 84px);
     width: 90.52px;
-    margin-left: 72.8vw;
-    margin-top: -25.2%;
+    margin-left: 70.4vw;
+    margin-top: -33.9%;
     cursor: pointer;
     display: flex;
     align-items: center;
@@ -59,7 +59,7 @@
     font-size: 20px;
     font-weight: 600;
     position: absolute;
-    width: 1333px;
+    width: 77.5vw;
     cursor: pointer;
 }
 
@@ -85,10 +85,10 @@
     font-size: 32px;
     font-weight: 600;
     background-color: brown;
-    width: calc(1333px - (90.52px + 90.52px));
-    height: 336px;
-    margin-left: 5.3vw;
-    margin-top: -19.7%;
+    width: 63.5vw;
+    height: 337px;
+    margin-left: 7vw;
+    margin-top: -26.3%;
     position: absolute;
 }
 

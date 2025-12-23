@@ -68,5 +68,6 @@ changeLayoutBack()
 //eventos
 
 document.querySelector('#btn').addEventListener('click', changeBackColor);
-
-
+const elemento = document.querySelector('#ls')
+const estilos = window.getComputedStyle(elemento);
+alert(parseFloat(estilos.height))
